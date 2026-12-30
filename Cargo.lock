@@ -558,6 +558,15 @@ dependencies = [
 ]
 
 [[package]]
+name = "tiff-core"
+version = "0.12.0"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "5e0a7a3a0eac265cff911c7b98d84be39f4d6f29df74d48c1749d01f7f0367ad"
+dependencies = [
+ "thiserror",
+]
+
+[[package]]
 name = "tiff-writer"
 version = "0.11.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
@@ -569,7 +578,7 @@ dependencies = [
  "lerc-writer",
  "ruzstd",
  "thiserror",
- "tiff-core",
+ "tiff-core 0.11.1",
  "weezl 0.2.1",
 ]
 
@@ -626,7 +635,7 @@ dependencies = [
  "tempfile",
  "thiserror",
  "tiff",
- "tiff-core",
+ "tiff-core 0.12.0",
  "tiff-writer",
 ]
 
