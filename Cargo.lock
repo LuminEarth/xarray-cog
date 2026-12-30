@@ -107,9 +107,9 @@ dependencies = [
 
 [[package]]
 name = "geotiff-core"
-version = "0.11.1"
+version = "0.12.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "7bddf1f3cee6f1a3ec78eabba1288418c33cdf30829642dd91c10e7f3f98ac12"
+checksum = "e7a28f93568d11a4eb3d0dca017dc65ef57de238ef5f9a538f8a336c2c461df9"
 
 [[package]]
 name = "getrandom"

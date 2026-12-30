@@ -22,7 +22,7 @@ pyo3 = { version = "0.30", optional = true }
 numpy = { version = "0.30", optional = true }
 serde = { version = "1", features = ["derive"], optional = true }
 serde_json = { version = "1", optional = true }
-geotiff-core = "0.11"
+geotiff-core = "0.12"
 tiff-core = "0.11"
 tiff-writer = "0.11"
 thiserror = "2"
